@@ -3,7 +3,15 @@
 **/log/*
 **/YOLO_Detection/*
 **/yolo_real/**
-**/hand_eye_calib/**
+**/hand_eye_calib/*
+**/datasets/*
+**/evel/*
+**/policies/*
+**/policy_runs/*
+**/recordings/*
+**/recordings_corr/*
+**/recordings_test/*
+**/scrap/*
 **/_pycache_/**
 
 

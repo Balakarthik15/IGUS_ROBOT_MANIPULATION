@@ -24,7 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'detector_node = block_detector.detector_node:main'
+            'detector_node = block_detector.detector_node:main',
+            'detector_node_sim = block_detector.detector_node_sim:main'
         ],
     },
 )

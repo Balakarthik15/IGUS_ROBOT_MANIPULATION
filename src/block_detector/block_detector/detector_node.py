@@ -55,7 +55,7 @@ class DetectorNode(Node):
     def __init__(self):
         super().__init__('block_detector')
         self.declare_parameter('model_path', os.path.expanduser('~/IGUS_ROBOT_MANIPULATION/models/best.pt'))
-        self.declare_parameter('conf', 0.5)
+        self.declare_parameter('conf', 0.75)
         self.declare_parameter('imgsz', 1280)
         self.declare_parameter('rate', 2.0)
         self.declare_parameter('image_topic', '/camera/camera/color/image_raw')
